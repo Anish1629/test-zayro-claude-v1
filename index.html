@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zayro | Custom printed hoodies, tees and long sleeves</title>
+<meta name="description" content="Upload your artwork and Zayro prints it on hoodies, tees and long sleeves. Made to order, delivered across India. Bulk discounts for clubs, teams and startups.">
+<meta name="theme-color" content="#30231F">
+<meta property="og:title" content="Zayro | Custom printed hoodies, tees and long sleeves">
+<meta property="og:description" content="Upload your artwork and Zayro prints it on hoodies, tees and long sleeves. Made to order, delivered across India. Bulk discounts for clubs, teams and startups.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="mark" href="index.html" aria-label="Zayro home"><img class="logo" src="assets/zayro-wordmark-espresso.png" alt="Zayro" width="757" height="138"></a>
+<nav id="nav"><a href="customise.html">Customise</a><a href="index.html#shop">Shop</a><a href="index.html#how">How it works</a><a href="index.html#bulk">Bulk orders</a><a href="index.html#faq">FAQ</a></nav>
+<a class="btn sm" href="customise.html">Start your design</a>
+<button type="button" class="mb" aria-expanded="false" aria-controls="nav">Menu</button>
+</div></header>
+<main>
+<section class="hero" id="top"><div class="wrap">
+<h1><img class="logo" src="assets/zayro-wordmark-cream.png" alt="Zayro" width="757" height="138"></h1>
+<p class="tag">Your design. Your identity.</p>
+<p class="lede">Upload your artwork and we print it on hoodies, tees and long sleeves. Made to order and delivered across India.</p>
+<div class="cta"><a class="btn" href="customise.html">Start your design</a><a class="btn ghost" href="#shop">See prices</a></div>
+</div></section>
+
+<section id="shop"><div class="wrap">
+<h2>Pick your piece</h2>
+<p class="sub">Prices include one print location, front or back. Printing both sides adds ₹199 per piece. Orders of 10 or more get a discount.</p>
+<div class="grid" id="cards"></div>
+</div></section>
+
+<section id="how"><div class="wrap">
+<h2>How it works</h2>
+<p class="sub">You see the price and a mockup before you pay anything.</p>
+<ol class="steps">
+<li><b>Choose and upload</b>Pick a piece, colour, size and print location, then add your artwork to preview it.</li>
+<li><b>Send on WhatsApp</b>Your selections arrive as a ready-made message. Attach your artwork file in the chat and we check it.</li>
+<li><b>Approve and pay</b>We confirm the final price, delivery date and a mockup. Once you approve and pay, we print and ship.</li>
+</ol>
+</div></section>
+
+<section id="bulk"><div class="wrap">
+<h2>Ordering for a club, team or startup?</h2>
+<p class="sub">Set your quantity on the customise page and the discount applies automatically. For mixed designs or 100+ pieces, message us for a custom quote.</p>
+<div class="tbl"><table><thead><tr><th>Quantity</th><th>Discount per piece</th></tr></thead>
+<tbody><tr><td>10 to 24</td><td>8% off</td></tr><tr><td>25 to 49</td><td>12% off</td></tr><tr><td>50 or more</td><td>15% off</td></tr></tbody></table></div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+<h2>Questions</h2>
+<details><summary>Can I print any design?</summary><p>Only artwork you own or have permission to use. We can't print copyrighted logos, characters or brand marks without the owner's permission.</p></details>
+<details><summary>What file should I use?</summary><p>A PNG with a transparent background, at least 2000 px on the long side. JPG, WebP and SVG also work. Attach the file in WhatsApp after you send your request.</p></details>
+<details><summary>How long does delivery take?</summary><p>Usually 7 to 10 working days after you approve the mockup. We confirm the exact date before you pay.</p></details>
+<details><summary>Can I return a custom order?</summary><p>Custom printed pieces are made just for you, so we can't accept returns for a change of mind. If your order arrives damaged or misprinted, message us within 48 hours and we'll make it right.</p></details>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<div><a class="mark" href="index.html" aria-label="Zayro home"><img class="logo" src="assets/zayro-wordmark-cream.png" alt="Zayro" width="757" height="138"></a><small style="margin-top:10px">Your design. Your identity.</small></div>
+<div><p id="ft"></p><small>© 2026 Zayro. All rights reserved.</small></div>
+</div></footer>
+
+<script src="shared.js"></script>
+<script>
+document.getElementById("cards").innerHTML=P.map(p=>`<div class="card"><div class="art">${svg(p.id,"#F8F5F0")}</div><div class="info"><h3>${p.n}</h3><span class="fit">${p.f}</span><span class="pr">${R(p.p)}</span><a class="btn" href="customise.html?piece=${p.id}">Customise</a></div></div>`).join("");
+</script>
+</body>
+</html>

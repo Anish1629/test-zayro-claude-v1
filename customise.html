@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zayro | Design your piece</title>
+<meta name="description" content="Choose a hoodie, tee or long sleeve, preview your artwork, and send your custom print request to Zayro on WhatsApp.">
+<meta name="theme-color" content="#30231F">
+<meta property="og:title" content="Zayro | Design your piece">
+<meta property="og:description" content="Choose a hoodie, tee or long sleeve, preview your artwork, and send your custom print request to Zayro on WhatsApp.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="mark" href="index.html" aria-label="Zayro home"><img class="logo" src="assets/zayro-wordmark-espresso.png" alt="Zayro" width="757" height="138"></a>
+<nav id="nav"><a href="customise.html">Customise</a><a href="index.html#shop">Shop</a><a href="index.html#how">How it works</a><a href="index.html#bulk">Bulk orders</a><a href="index.html#faq">FAQ</a></nav>
+<a class="btn sm" href="index.html#shop">Back to shop</a>
+<button type="button" class="mb" aria-expanded="false" aria-controls="nav">Menu</button>
+</div></header>
+<main>
+<section id="customise"><div class="wrap">
+<h2>Design your piece</h2>
+<p class="sub">Choose your options, preview your artwork and send the request on WhatsApp. Nothing is charged until we confirm the details with you. Ordering 10 or more? <a href="index.html#bulk">See bulk discounts</a>.</p>
+<div class="cz">
+<div class="pv">
+<div class="stage"><div class="gw"><div id="garm"></div>
+<div class="pa" id="pa"><img id="pimg" alt="" hidden><span id="pph">Your artwork goes here</span></div></div></div>
+<div class="vw"><button type="button" data-v="front" aria-pressed="true">Front</button><button type="button" data-v="back" aria-pressed="false">Back</button></div>
+<p class="hint" id="cap"></p>
+</div>
+<form id="f" novalidate>
+<fieldset><legend>Piece</legend><div class="opts" id="o-prod"></div></fieldset>
+<fieldset><legend>Colour</legend><div class="opts" id="o-col"></div></fieldset>
+<fieldset><legend>Size</legend><div class="opts" id="o-size"></div><p class="hint">Need mixed sizes? List them in the notes.</p></fieldset>
+<fieldset><legend>Print location</legend><div class="opts" id="o-pl"></div></fieldset>
+<div class="fg"><label class="lab" for="file">Your artwork</label>
+<input type="file" id="file" accept="image/png,image/jpeg,image/webp,image/svg+xml"> <button type="button" id="rm" class="btn ghost sm" hidden>Remove</button>
+<p class="hint" id="msg" aria-live="polite">A PNG with a transparent background works best. The preview stays on your device, so attach the file in WhatsApp after you tap Send.</p></div>
+<div class="fg"><label class="lab" for="notes">Print notes (optional)</label><textarea id="notes" name="notes" rows="3" placeholder="Text to add, exact placement, mixed sizes, anything else"></textarea></div>
+<div class="row fg"><div><label class="lab" for="qty">Quantity</label><input type="number" id="qty" name="qty" min="1" max="500" value="1" inputmode="numeric"></div>
+<div><label class="lab" for="nm">Your name</label><input type="text" id="nm" name="nm" autocomplete="name"></div></div>
+<div class="fg"><label class="lab" for="pc">City and pincode</label><input type="text" id="pc" name="pc" autocomplete="postal-code"></div>
+<div class="sum" aria-live="polite"><p id="s1"></p><p>Estimated total <b id="s2"></b></p><p class="hint" id="s3"></p></div>
+<label class="ck"><input type="checkbox" id="rt" name="rt"><span>I own this artwork or have permission to print it. I understand Zayro can't print copyrighted logos, characters or brand marks without permission.</span></label>
+<button type="button" class="btn" id="send" disabled>Send request on WhatsApp</button>
+<p class="hint" id="st" aria-live="polite"></p>
+<p class="hint">Shipping is extra and confirmed on WhatsApp.</p>
+</form>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<div><a class="mark" href="index.html" aria-label="Zayro home"><img class="logo" src="assets/zayro-wordmark-cream.png" alt="Zayro" width="757" height="138"></a><small style="margin-top:10px">Your design. Your identity.</small></div>
+<div><p id="ft"></p><small>© 2026 Zayro. All rights reserved.</small></div>
+</div></footer>
+
+<script src="shared.js"></script>
+<script src="customise.js"></script>
+</body>
+</html>
